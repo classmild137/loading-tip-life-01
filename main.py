@@ -40,6 +40,8 @@ def validate(tip):
     # after "Tip" and the semicolon are pauses, not sentence breaks.)
     assert tip.endswith(".") and tip.count(".") == 1, \
         "tip must be a single sentence"
+    # Loading-screen voice: address the player directly, second person.
+    assert " your " in tip, "tip must speak to the player (second person)"
 
 
 def main(argv):
